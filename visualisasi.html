@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { 'colors': { 'surface-container-low': '#eff4ff', 'outline-variant': '#bfc7d2', 'surface-container-highest': '#d3e4fe', 'secondary-fixed-dim': '#7bd0ff', 'tertiary-fixed': '#e1e0ff', 'on-secondary': '#ffffff', 'on-primary-fixed': '#001d31', 'error': '#ba1a1a', 'tertiary': '#4648d4', 'surface-container': '#e5eeff', 'on-secondary-fixed': '#001e2c', 'on-background': '#0b1c30', 'surface-tint': '#006398', 'error-container': '#ffdad6', 'surface-container-lowest': '#ffffff', 'on-tertiary-fixed-variant': '#2f2ebe', 'on-primary-container': '#fdfcff', 'surface-variant': '#d3e4fe', 'on-primary-fixed-variant': '#004b73', 'primary-fixed': '#cce5ff', 'surface': '#f8f9ff', 'on-tertiary-fixed': '#07006c', 'inverse-surface': '#213145', 'on-secondary-fixed-variant': '#004c69', 'on-surface-variant': '#3f4850', 'primary-fixed-dim': '#93ccff', 'outline': '#707881', 'inverse-on-surface': '#eaf1ff', 'surface-container-high': '#dce9ff', 'secondary-container': '#40c2fd', 'secondary': '#00668a', 'primary': '#006194', 'on-error': '#ffffff', 'on-primary': '#ffffff', 'tertiary-fixed-dim': '#c0c1ff', 'surface-bright': '#f8f9ff', 'secondary-fixed': '#c4e7ff', 'on-error-container': '#93000a', 'primary-container': '#007bb9', 'tertiary-container': '#6063ee', 'on-tertiary-container': '#fffbff', 'on-surface': '#0b1c30', 'on-secondary-container': '#004d6a', 'inverse-primary': '#93ccff', 'background': '#f8f9ff', 'surface-dim': '#cbdbf5', 'on-tertiary': '#ffffff' }, 'borderRadius': { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, 'spacing': { 'gutter-mobile': '1rem', 'space-xl': '2rem', 'margin-mobile': '1rem', 'space-md': '1rem', 'space-sm': '0.5rem', 'space-lg': '1.5rem', 'margin': '2rem', 'gutter': '1.5rem', 'space-xs': '0.25rem' }, 'fontFamily': { 'headline-xl-mobile': ['Inter'], 'label-md': ['Inter'], 'label-sm': ['Inter'], 'label-lg': ['Inter'], 'mono-metric': ['JetBrains Mono'], 'headline-lg-mobile': ['Inter'], 'body-sm': ['Inter'], 'headline-sm': ['Inter'], 'headline-md': ['Inter'], 'body-md': ['Inter'], 'body-lg': ['Inter'], 'headline-lg': ['Inter'], 'headline-xl': ['Inter'] }, 'fontSize': { 'headline-xl-mobile': ['28px', {'lineHeight': '36px', 'letterSpacing': '-0.015em', 'fontWeight': '700'}], 'label-md': ['12px', {'lineHeight': '16px', 'fontWeight': '500'}], 'label-sm': ['11px', {'lineHeight': '14px', 'letterSpacing': '0.025em', 'fontWeight': '600'}], 'label-lg': ['14px', {'lineHeight': '20px', 'fontWeight': '600'}], 'mono-metric': ['24px', {'lineHeight': '32px', 'letterSpacing': '-0.02em', 'fontWeight': '600'}], 'headline-lg-mobile': ['22px', {'lineHeight': '28px', 'letterSpacing': '-0.01em', 'fontWeight': '600'}], 'body-sm': ['12px', {'lineHeight': '18px', 'fontWeight': '400'}], 'headline-sm': ['16px', {'lineHeight': '24px', 'fontWeight': '600'}], 'headline-md': ['20px', {'lineHeight': '28px', 'letterSpacing': '-0.01em', 'fontWeight': '600'}], 'body-md': ['14px', {'lineHeight': '20px', 'fontWeight': '400'}], 'body-lg': ['16px', {'lineHeight': '24px', 'fontWeight': '400'}], 'headline-lg': ['28px', {'lineHeight': '36px', 'letterSpacing': '-0.015em', 'fontWeight': '600'}], 'headline-xl': ['36px', {'lineHeight': '44px', 'letterSpacing': '-0.02em', 'fontWeight': '700'}] } } } };</script><title>Reviewlytics | Visualisasi</title><link rel="icon" type="image/svg+xml" href="static/img/reviewlytics-logo.svg"></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-screen w-72 bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col flex-1"><div class="px-6 py-5 flex items-start gap-3 bg-surface-container-lowest"><img alt="Logo Reviewlytics" class="h-10 w-10 object-contain mt-0.5" src="static/img/reviewlytics-logo.svg"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface font-bold leading-tight">Reviewlytics</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">&amp; Complaint Classification</span><span class="font-label-sm text-label-sm text-primary font-semibold tracking-wide mt-1 uppercase">MyFirstMedia &amp; MyOrbit Analytics</span></div></div><div class="px-6 pt-2 pb-1"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider font-semibold">Navigasi Analisis</span></div><nav class="flex flex-col gap-1 px-4 py-2" data-active-classes="bg-surface-container-highest text-primary font-semibold shadow-sm"><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="dataset-management" href="dataset.html"><span class="material-symbols-outlined text-[20px]">table_view</span><span>Dataset Ulasan</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="analisis-sentimen" href="index.html"><span class="material-symbols-outlined text-[20px]">sentiment_satisfied</span><span>Analisis Sentimen</span></a><a aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors bg-surface-container-highest text-primary font-semibold shadow-sm" data-path="visualisasi-data" href="visualisasi.html"><span class="material-symbols-outlined text-[20px]">insights</span><span>Visualisasi MyFirstMedia</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="klasifikasi-keluhan-myorbit" href="myorbit.html"><span class="material-symbols-outlined text-[20px]">science</span><span>Klasifikasi Keluhan MyOrbit</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="visualisasi-myorbit" href="visualisasi-myorbit.html"><span class="material-symbols-outlined text-[20px]">insights</span><span>Visualisasi MyOrbit</span></a></nav></div></aside><div class="pl-72 flex flex-col min-h-screen bg-surface"><header class="fixed top-0 left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 flex items-center justify-between px-8 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-3"><div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant"><span class="material-symbols-outlined text-[18px] text-outline">home_app_logo</span><span>Sistem Analisis</span><span class="text-outline-variant">/</span><span class="text-primary font-medium font-label-md text-label-md">MyFirstMedia Play Store</span></div></div><div class="flex items-center gap-4"><div class="hidden xl:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-low"><span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span><span class="font-label-sm text-label-sm text-on-surface">Periode: Jan 2024 — Sekarang</span></div><div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm font-semibold">Google Play Store Synced</span></div><div class="h-6 w-px bg-surface-container-high mx-1"></div><div class="flex items-center gap-3 pl-1"><div class="flex flex-col text-right hidden md:flex"><span class="font-label-sm text-label-sm font-semibold text-on-surface leading-tight">Fitri Nur Fadiyah dan Nazwa Nurul Qurotaaini</span><span class="font-body-sm text-[11px] text-on-surface-variant leading-tight">Peneliti Utama</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-sm ring-2 ring-surface-container-high" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7aK3inDR7cNxzAdltw5Kd-n3G2jPx8wU9cEHmQh7xPWkqceZOuRtQitlS3zCeiC-wuyeulo0sYIYjJ9WXig49ofJO_GJab3Sqdhe3Klngpu315yfnn-YqkgNFVhNc_X2181O2KJddyHtewG046z5kmci_jqPueSAXdCHpwis7LdvB2reba56aFRcKx8ScZMhimd3vOhGWHWiAK3ZgRqY3Y12yJmayKYdvKQibKXo"/></div></div></header><main class="flex-1 pt-16 px-8 py-8 w-full"><div class="flex flex-col w-full gap-8">
+<!-- Header Bar -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)]">
+<div class="flex flex-col gap-1 max-w-2xl">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container-high text-primary">
+<span class="material-symbols-outlined text-[18px]">insights</span>
+</span>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">Visual Analytics Engine</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Visualisasi Data</h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Eksplorasi visual mendalam mengenai distribusi sentimen, kategori keluhan, frekuensi kata (Word Cloud), dan pola rating ulasan MyFirstMedia.
+      </p>
+</div>
+</div>
+<!-- Primary Analytics Grid: Row 1 (Donut + Vertical Bar Chart) -->
+<section class="bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)]" aria-labelledby="model-metrics-title">
+<div class="mb-5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-bold" id="model-metrics-title">Perbandingan Metrik Model MyFirstMedia</h2>
+<p class="mt-1 font-body-sm text-body-sm text-on-surface-variant">Perbandingan Accuracy dan metrik macro. Nilai ditampilkan pada skala 0–1 sesuai hasil evaluasi.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+<div class="rounded-xl bg-surface-container-low/60 p-4">
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Accuracy</h3>
+<div class="mt-4 space-y-3">
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>IndoBERT</span><strong>0.9344</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="IndoBERT Accuracy 0.9344"><div class="h-full rounded-full bg-primary" style="width: 93.44%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>Lexicon Based</span><strong>0.6829</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="Lexicon Based Accuracy 0.6829"><div class="h-full rounded-full bg-secondary" style="width: 68.29%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>KNN (TF-IDF)</span><strong>0.9293</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="KNN Accuracy 0.9293"><div class="h-full rounded-full bg-tertiary" style="width: 92.93%"></div></div></div>
+</div>
+</div>
+<div class="rounded-xl bg-surface-container-low/60 p-4">
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Macro Precision</h3>
+<div class="mt-4 space-y-3">
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>IndoBERT</span><strong>0.7264</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="IndoBERT Macro Precision 0.7264"><div class="h-full rounded-full bg-primary" style="width: 72.64%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>Lexicon Based</span><strong>0.5185</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="Lexicon Based Macro Precision 0.5185"><div class="h-full rounded-full bg-secondary" style="width: 51.85%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>KNN (TF-IDF)</span><strong>0.8041</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="KNN Macro Precision 0.8041"><div class="h-full rounded-full bg-tertiary" style="width: 80.41%"></div></div></div>
+</div>
+</div>
+<div class="rounded-xl bg-surface-container-low/60 p-4">
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Macro Recall</h3>
+<div class="mt-4 space-y-3">
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>IndoBERT</span><strong>0.6558</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="IndoBERT Macro Recall 0.6558"><div class="h-full rounded-full bg-primary" style="width: 65.58%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>Lexicon Based</span><strong>0.6517</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="Lexicon Based Macro Recall 0.6517"><div class="h-full rounded-full bg-secondary" style="width: 65.17%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>KNN (TF-IDF)</span><strong>0.6542</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="KNN Macro Recall 0.6542"><div class="h-full rounded-full bg-tertiary" style="width: 65.42%"></div></div></div>
+</div>
+</div>
+<div class="rounded-xl bg-surface-container-low/60 p-4">
+<h3 class="font-label-md text-label-md font-semibold text-on-surface">Macro F1-score</h3>
+<div class="mt-4 space-y-3">
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>IndoBERT</span><strong>0.6789</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="IndoBERT Macro F1-score 0.6789"><div class="h-full rounded-full bg-primary" style="width: 67.89%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>Lexicon Based</span><strong>0.5139</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="Lexicon Based Macro F1-score 0.5139"><div class="h-full rounded-full bg-secondary" style="width: 51.39%"></div></div></div>
+<div><div class="mb-1 flex justify-between gap-2 text-xs"><span>KNN (TF-IDF)</span><strong>0.6919</strong></div><div class="h-2 overflow-hidden rounded-full bg-surface-container-high" role="img" aria-label="KNN Macro F1-score 0.6919"><div class="h-full rounded-full bg-tertiary" style="width: 69.19%"></div></div></div>
+</div>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Card 1: Diagram Distribusi Sentimen (Donut) -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Diagram Distribusi Sentimen</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-primary font-label-sm text-label-sm font-semibold">10.895 Ulasan</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Distribusi sentimen ulasan MyFirstMedia berdasarkan rating Google Play.</p>
+<!-- Donut Visualizer -->
+<div class="relative flex items-center justify-center my-4">
+<svg class="w-56 h-56 transform -rotate-90" viewbox="0 0 160 160">
+<!-- Background track -->
+<circle class="text-surface-container" cx="80" cy="80" fill="transparent" r="62" stroke="currentColor" stroke-width="22"></circle>
+<circle class="text-[#fda4af]" cx="80" cy="80" fill="transparent" r="62" stroke="currentColor" stroke-dasharray="329.3 389.6" stroke-dashoffset="0.0" stroke-linecap="round" stroke-width="22"></circle>
+<circle class="text-[#6ee7b7]" cx="80" cy="80" fill="transparent" r="62" stroke="currentColor" stroke-dasharray="45.7 389.6" stroke-dashoffset="-329.3" stroke-linecap="round" stroke-width="22"></circle>
+<circle class="text-[#93c5fd]" cx="80" cy="80" fill="transparent" r="62" stroke="currentColor" stroke-dasharray="14.6 389.6" stroke-dashoffset="-375.0" stroke-linecap="round" stroke-width="22"></circle>
+</svg>
+<div class="absolute flex flex-col items-center justify-center text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Dominan</span>
+<span class="font-headline-xl text-headline-xl font-bold text-on-surface leading-none mt-1">84,5%</span>
+<span class="font-label-md text-label-md font-semibold text-[#be123c] mt-0.5">Negatif</span>
+</div>
+</div>
+</div>
+<!-- Donut Legend & Stats -->
+<div class="grid grid-cols-3 gap-3 pt-4 border-t-0 bg-surface-container-low/60 p-4 rounded-xl">
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-[#f43f5e]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Negatif</span>
+</div>
+<span class="font-mono-metric text-headline-sm text-on-surface font-semibold">84,5%</span>
+<span class="font-body-sm text-[11px] text-outline">9.210 ulasan</span>
+</div>
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-[#10b981]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Positif</span>
+</div>
+<span class="font-mono-metric text-headline-sm text-on-surface font-semibold">11,7%</span>
+<span class="font-body-sm text-[11px] text-outline">1.278 ulasan</span>
+</div>
+<div class="flex flex-col items-center text-center p-2 rounded-lg bg-surface-container-lowest">
+<div class="flex items-center gap-1.5 mb-1">
+<span class="w-2.5 h-2.5 rounded-full bg-[#3b82f6]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Netral</span>
+</div>
+<span class="font-mono-metric text-headline-sm text-on-surface font-semibold">3,7%</span>
+<span class="font-body-sm text-[11px] text-outline">407 ulasan</span>
+</div>
+</div>
+</div>
+<!-- Card 2: Grafik Batang Sentimen (Vertical Bar Chart) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Grafik Batang Sentimen Temporal</h2>
+</div>
+<div class="flex items-center gap-4 text-xs">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-sm bg-[#6ee7b7]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Positif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-sm bg-[#fda4af]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Negatif</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-sm bg-[#93c5fd]"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Netral</span>
+</div>
+</div>
+</div>
+<!-- Vertical Bars Area -->
+<div class="h-64 w-full flex items-end justify-between gap-4 pt-6 px-4 bg-surface-container-low/40 rounded-xl relative">
+<!-- Subtle Grid Guidelines -->
+<div class="absolute inset-x-4 top-10 border-b border-surface-container-high/60"></div>
+<div class="absolute inset-x-4 top-28 border-b border-surface-container-high/60"></div>
+<div class="absolute inset-x-4 top-44 border-b border-surface-container-high/60"></div>
+<!-- Q1 2024 -->
+<div class="flex-1 flex flex-col items-center h-full justify-end z-10">
+<div class="w-full flex items-end justify-center gap-1.5 h-44">
+<!-- Positif -->
+<div class="w-5 bg-[#6ee7b7] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 52%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Positif: 1,120</span>
+</div>
+<!-- Negatif -->
+<div class="w-5 bg-[#fda4af] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 78%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Negatif: 1,680</span>
+</div>
+<!-- Netral -->
+<div class="w-5 bg-[#93c5fd] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 24%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Netral: 410</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium mt-3">Q1 2024</span>
+</div>
+<!-- Q2 2024 -->
+<div class="flex-1 flex flex-col items-center h-full justify-end z-10">
+<div class="w-full flex items-end justify-center gap-1.5 h-44">
+<div class="w-5 bg-[#6ee7b7] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 60%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Positif: 1,290</span>
+</div>
+<div class="w-5 bg-[#fda4af] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 88%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Negatif: 1,890</span>
+</div>
+<div class="w-5 bg-[#93c5fd] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 22%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Netral: 390</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium mt-3">Q2 2024</span>
+</div>
+<!-- Q3 2024 -->
+<div class="flex-1 flex flex-col items-center h-full justify-end z-10">
+<div class="w-full flex items-end justify-center gap-1.5 h-44">
+<div class="w-5 bg-[#6ee7b7] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 48%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Positif: 1,040</span>
+</div>
+<div class="w-5 bg-[#fda4af] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 94%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Negatif: 2,020</span>
+</div>
+<div class="w-5 bg-[#93c5fd] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 20%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Netral: 360</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium mt-3">Q3 2024</span>
+</div>
+<!-- Q4 (Berjalan) -->
+<div class="flex-1 flex flex-col items-center h-full justify-end z-10">
+<div class="w-full flex items-end justify-center gap-1.5 h-44">
+<div class="w-5 bg-[#6ee7b7] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 56%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Positif: 1,168</span>
+</div>
+<div class="w-5 bg-[#fda4af] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 42%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Negatif: 750</span>
+</div>
+<div class="w-5 bg-[#93c5fd] rounded-t-md transition-all duration-500 hover:opacity-80 relative group" style="height: 26%;">
+<span class="absolute -top-7 left-1/2 -translate-x-1/2 hidden group-hover:block bg-inverse-surface text-inverse-on-surface font-label-sm text-[10px] px-2 py-0.5 rounded shadow pointer-events-none whitespace-nowrap">Netral: 362</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium mt-3">Q4 (Okt-Nov)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Analytics Grid: Row 2 (Complaint Distribution + Rating Distribution) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Card 3: Grafik Distribusi Kategori Keluhan (Horizontal Pareto-style Bar) -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)]">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Grafik Distribusi Kategori Keluhan</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">6,340 Keluhan</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Peringkat 7 kategori isu terbanyak berdasarkan ekstraksi NLP klasifikasi teks</p>
+<div class="flex flex-col gap-4">
+<!-- Item 1: Gangguan Koneksi (34%) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+              Gangguan Koneksi (LOS / Red Blinking)
+            </span>
+<span class="font-mono-metric text-label-md font-semibold text-on-surface">34% <span class="text-outline font-normal font-body-sm">(2,156 ulasan)</span></span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-error rounded-full transition-all duration-700" style="width: 34%;"></div>
+</div>
+</div>
+<!-- Item 2: Kecepatan Lambat (24%) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#f97316]"></span>
+              Kecepatan Lambat &amp; FUP Throttle
+            </span>
+<span class="font-mono-metric text-label-md font-semibold text-on-surface">24% <span class="text-outline font-normal font-body-sm">(1,521 ulasan)</span></span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-[#f97316] rounded-full transition-all duration-700" style="width: 24%;"></div>
+</div>
+</div>
+<!-- Item 3: Tagihan (15%) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#eab308]"></span>
+              Ketidaksesuaian Tagihan &amp; Autodebet
+            </span>
+<span class="font-mono-metric text-label-md font-semibold text-on-surface">15% <span class="text-outline font-normal font-body-sm">(951 ulasan)</span></span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-[#eab308] rounded-full transition-all duration-700" style="width: 15%;"></div>
+</div>
+</div>
+<!-- Item 4: Login Akun (12%) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+              Login Akun / OTP Gagal
+            </span>
+<span class="font-mono-metric text-label-md font-semibold text-on-surface">12% <span class="text-outline font-normal font-body-sm">(760 ulasan)</span></span>
+</div>
+<div class="w-full h-3 rounded-full bg-secondary rounded-full transition-all duration-700" style="width: 12%;"></div>
+</div>
+<!-- Item 5: Kesalahan Aplikasi (8%) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+              Kesalahan Aplikasi (Crash &amp; Freeze)
+            </span>
+<span class="font-mono-metric text-label-md font-semibold text-on-surface">8% <span class="text-outline font-normal font-body-sm">(507 ulasan)</span></span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-tertiary rounded-full transition-all duration-700" style="width: 8%;"></div>
+</div>
+</div>
+<!-- Item 6: Gangguan Layanan Pelanggan (5%) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+              Respon Layanan Pelanggan / CS Bot
+            </span>
+<span class="font-mono-metric text-label-md font-semibold text-on-surface">5% <span class="text-outline font-normal font-body-sm">(317 ulasan)</span></span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-primary-container rounded-full transition-all duration-700" style="width: 5%;"></div>
+</div>
+</div>
+<!-- Item 7: Lainnya (2%) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center text-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+              Lainnya (Fitur request, UI feedback)
+            </span>
+<span class="font-mono-metric text-label-md font-semibold text-on-surface">2% <span class="text-outline font-normal font-body-sm">(129 ulasan)</span></span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-outline rounded-full transition-all duration-700" style="width: 2%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4: Grafik Distribusi Rating Pengguna (1 - 5 Bintang) -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-[#f59e0b]"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Distribusi Rating Google Play</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">Total 10.895</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Sebaran akumulatif skor bintang 1 hingga 5 dari toko aplikasi</p>
+<!-- Rating Overview Pill -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-low/70 mb-6">
+<div class="flex flex-col items-center justify-center pr-4 border-r-0">
+<span class="font-headline-xl text-[44px] font-bold text-on-surface leading-none">1,58</span>
+<div class="flex text-[#f59e0b] mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 0.5;">star_half</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+<span class="font-body-sm text-[11px] text-outline mt-1">Skor Rata-rata</span>
+</div>
+<div class="flex-1 flex flex-col justify-center gap-2">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Ulasan Negatif (1-2★)</span>
+<span class="font-mono-metric font-semibold text-error">84,5%</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Ulasan Netral (3★)</span>
+<span class="font-mono-metric font-semibold text-[#6366f1]">3,7%</span>
+</div>
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Ulasan Positif (4-5★)</span>
+<span class="font-mono-metric font-semibold text-[#10b981]">11,7%</span>
+</div>
+</div>
+</div>
+<!-- Rating Horizontal Bars -->
+<div class="flex flex-col gap-3">
+<!-- 5 Stars -->
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1 w-14 font-label-sm text-label-sm font-semibold text-on-surface">
+<span>5</span>
+<span class="material-symbols-outlined text-[14px] text-[#f59e0b]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-[#10b981] rounded-full" style="width: 9.4%;"></div>
+</div>
+<span class="font-mono-metric text-label-sm font-semibold w-12 text-right text-on-surface">9,4%</span>
+</div>
+<!-- 4 Stars -->
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1 w-14 font-label-sm text-label-sm font-semibold text-on-surface">
+<span>4</span>
+<span class="material-symbols-outlined text-[14px] text-[#f59e0b]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-[#34d399] rounded-full" style="width: 2.3%;"></div>
+</div>
+<span class="font-mono-metric text-label-sm font-semibold w-12 text-right text-on-surface">2,3%</span>
+</div>
+<!-- 3 Stars -->
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1 w-14 font-label-sm text-label-sm font-semibold text-on-surface">
+<span>3</span>
+<span class="material-symbols-outlined text-[14px] text-[#f59e0b]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-[#93c5fd] rounded-full" style="width: 3.7%;"></div>
+</div>
+<span class="font-mono-metric text-label-sm font-semibold w-12 text-right text-on-surface">3,7%</span>
+</div>
+<!-- 2 Stars -->
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1 w-14 font-label-sm text-label-sm font-semibold text-on-surface">
+<span>2</span>
+<span class="material-symbols-outlined text-[14px] text-[#f59e0b]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-[#fb923c] rounded-full" style="width: 5.7%;"></div>
+</div>
+<span class="font-mono-metric text-label-sm font-semibold w-12 text-right text-on-surface">5,7%</span>
+</div>
+<!-- 1 Star -->
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-1 w-14 font-label-sm text-label-sm font-semibold text-on-surface">
+<span>1</span>
+<span class="material-symbols-outlined text-[14px] text-[#f59e0b]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 78.9%;"></div>
+</div>
+<span class="font-mono-metric text-label-sm font-semibold w-12 text-right text-on-surface">78,9%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Word Cloud Section: Full Corpus Word Cloud (Card 5) -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)] relative overflow-hidden">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+<div>
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Word Cloud: Seluruh Ulasan MyFirstMedia</h2>
+</div>
+</div>
+</div>
+<!-- Bespoke Modern Canvas Word Cloud Representation -->
+<div class="bg-surface-container-low/40 rounded-2xl p-8 min-h-[300px] flex flex-wrap items-center justify-center gap-x-6 gap-y-4 text-center select-none relative">
+<!-- High Weight Words -->
+<span class="text-4xl md:text-5xl font-extrabold text-primary hover:scale-110 transition-transform cursor-pointer tracking-tight">internet</span>
+<span class="text-2xl md:text-3xl font-bold text-outline-variant hover:scale-105 transition-transform cursor-pointer">pembayaran</span>
+<span class="text-4xl md:text-6xl font-black text-[#be123c] hover:scale-110 transition-transform cursor-pointer tracking-tighter">lemot</span>
+<span class="text-xl md:text-2xl font-medium text-secondary hover:scale-105 transition-transform cursor-pointer">fitur</span>
+<span class="text-3xl md:text-5xl font-bold text-on-surface hover:scale-110 transition-transform cursor-pointer">aplikasi</span>
+<span class="text-lg md:text-xl font-medium text-outline hover:scale-105 transition-transform cursor-pointer">paket</span>
+<span class="text-3xl md:text-4xl font-extrabold text-[#b45309] hover:scale-110 transition-transform cursor-pointer">tagihan</span>
+<span class="text-2xl md:text-3xl font-semibold text-[#047857] hover:scale-105 transition-transform cursor-pointer">cepat</span>
+<span class="text-4xl md:text-5xl font-black text-error hover:scale-110 transition-transform cursor-pointer tracking-tight">mati</span>
+<span class="text-xl md:text-2xl font-medium text-tertiary hover:scale-105 transition-transform cursor-pointer">router</span>
+<span class="text-4xl md:text-6xl font-black text-primary-container hover:scale-110 transition-transform cursor-pointer tracking-tight">wifi</span>
+<span class="text-lg md:text-xl font-normal text-on-surface-variant hover:scale-105 transition-transform cursor-pointer">login</span>
+<span class="text-2xl md:text-3xl font-bold text-on-secondary-container hover:scale-105 transition-transform cursor-pointer">bayar</span>
+<span class="text-3xl md:text-4xl font-semibold text-secondary hover:scale-110 transition-transform cursor-pointer">layanan</span>
+<span class="text-4xl md:text-5xl font-extrabold text-[#991b1b] hover:scale-110 transition-transform cursor-pointer">gangguan</span>
+<span class="text-xl md:text-2xl font-medium text-outline hover:scale-105 transition-transform cursor-pointer">cs</span>
+<span class="text-3xl md:text-4xl font-bold text-[#059669] hover:scale-110 transition-transform cursor-pointer">bagus</span>
+<span class="text-lg md:text-xl font-medium text-tertiary-container hover:scale-105 transition-transform cursor-pointer">update</span>
+<span class="text-2xl md:text-3xl font-semibold text-[#10b981] hover:scale-105 transition-transform cursor-pointer">stabil</span>
+<span class="text-2xl md:text-3xl font-bold text-[#b45309] hover:scale-105 transition-transform cursor-pointer">teknisi</span>
+<span class="text-3xl md:text-4xl font-extrabold text-error hover:scale-110 transition-transform cursor-pointer">error</span>
+<span class="text-xl md:text-2xl font-normal text-on-surface-variant hover:scale-105 transition-transform cursor-pointer">bantu</span>
+<span class="text-2xl md:text-3xl font-bold text-[#be123c] hover:scale-105 transition-transform cursor-pointer">kecewa</span>
+<span class="text-lg md:text-xl font-medium text-outline hover:scale-105 transition-transform cursor-pointer">jaringan</span>
+</div>
+</div>
+<!-- Word Cloud Section: 3 Columns by Sentiment (Card 6) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- 6a: Word Cloud Sentimen Positif -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-[#10b981]"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sentimen Positif</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-[#d1fae5] text-[#047857] font-label-sm text-label-sm font-semibold">11,7%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Kata kunci kepuasan pelanggan dan pujian layanan</p>
+<!-- Pastel Mint Cloud Canvas -->
+<div class="bg-[#f0fdf4] rounded-xl p-5 min-h-[220px] flex flex-wrap items-center justify-center gap-x-4 gap-y-3 text-center select-none">
+<span class="text-3xl font-extrabold text-[#047857] hover:scale-110 transition-transform cursor-pointer">cepat</span>
+<span class="text-xl font-semibold text-[#059669] hover:scale-105 transition-transform cursor-pointer">mudah</span>
+<span class="text-2xl font-bold text-[#10b981] hover:scale-105 transition-transform cursor-pointer">bagus</span>
+<span class="text-lg font-medium text-[#047857] hover:scale-105 transition-transform cursor-pointer">puas</span>
+<span class="text-3xl font-black text-[#065f46] hover:scale-110 transition-transform cursor-pointer">stabil</span>
+<span class="text-base font-normal text-[#10b981] hover:scale-105 transition-transform cursor-pointer">ramah</span>
+<span class="text-2xl font-bold text-[#059669] hover:scale-105 transition-transform cursor-pointer">lancar</span>
+<span class="text-xl font-semibold text-[#047857] hover:scale-105 transition-transform cursor-pointer">membantu</span>
+<span class="text-2xl font-extrabold text-[#065f46] hover:scale-110 transition-transform cursor-pointer">terbaik</span>
+<span class="text-sm font-medium text-[#10b981] hover:scale-105 transition-transform cursor-pointer">mantap</span>
+</div>
+</div>
+</div>
+<!-- 6b: Word Cloud Sentimen Negatif -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-[#f43f5e]"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sentimen Negatif</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-[#ffe4e6] text-[#be123c] font-label-sm text-label-sm font-semibold">84,5%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Kata kunci komplain teknis dan keluhan finansial</p>
+<!-- Pastel Rose Cloud Canvas -->
+<div class="bg-[#fff1f2] rounded-xl p-5 min-h-[220px] flex flex-wrap items-center justify-center gap-x-4 gap-y-3 text-center select-none">
+<span class="text-3xl font-black text-[#9f1239] hover:scale-110 transition-transform cursor-pointer">lemot</span>
+<span class="text-xl font-bold text-[#be123c] hover:scale-105 transition-transform cursor-pointer">rugi</span>
+<span class="text-3xl font-extrabold text-error hover:scale-110 transition-transform cursor-pointer">mati</span>
+<span class="text-2xl font-bold text-[#e11d48] hover:scale-105 transition-transform cursor-pointer">los</span>
+<span class="text-3xl font-black text-[#881337] hover:scale-110 transition-transform cursor-pointer">gangguan</span>
+<span class="text-lg font-medium text-[#be123c] hover:scale-105 transition-transform cursor-pointer">putus</span>
+<span class="text-2xl font-bold text-[#9f1239] hover:scale-105 transition-transform cursor-pointer">kecewa</span>
+<span class="text-base font-medium text-[#e11d48] hover:scale-105 transition-transform cursor-pointer">pending</span>
+<span class="text-xl font-semibold text-[#881337] hover:scale-105 transition-transform cursor-pointer">mahal</span>
+<span class="text-2xl font-bold text-error hover:scale-110 transition-transform cursor-pointer">komplain</span>
+</div>
+</div>
+</div>
+<!-- 6c: Word Cloud Sentimen Netral -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-[0_1px_3px_0_rgba(15,23,42,0.03),0_8px_24px_-4px_rgba(15,23,42,0.05)] flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-[#6366f1]"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Sentimen Netral</h3>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-[#e0e7ff] text-[#4338ca] font-label-sm text-label-sm font-semibold">3,7%</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Pertanyaan operasional, info langganan, dan promosi</p>
+<!-- Pastel Lavender / Sky Blue Cloud Canvas -->
+<div class="bg-[#f0f4ff] rounded-xl p-5 min-h-[220px] flex flex-wrap items-center justify-center gap-x-4 gap-y-3 text-center select-none">
+<span class="text-3xl font-extrabold text-[#3730a3] hover:scale-110 transition-transform cursor-pointer">update</span>
+<span class="text-xl font-semibold text-[#4f46e5] hover:scale-105 transition-transform cursor-pointer">promo</span>
+<span class="text-2xl font-bold text-[#4338ca] hover:scale-105 transition-transform cursor-pointer">cek</span>
+<span class="text-lg font-medium text-[#2563eb] hover:scale-105 transition-transform cursor-pointer">paket</span>
+<span class="text-3xl font-black text-[#1e40af] hover:scale-110 transition-transform cursor-pointer">info</span>
+<span class="text-base font-normal text-[#4f46e5] hover:scale-105 transition-transform cursor-pointer">fitur</span>
+<span class="text-2xl font-bold text-[#3730a3] hover:scale-105 transition-transform cursor-pointer">akun</span>
+<span class="text-xl font-semibold text-[#2563eb] hover:scale-105 transition-transform cursor-pointer">tanya</span>
+<span class="text-2xl font-extrabold text-[#1d4ed8] hover:scale-110 transition-transform cursor-pointer">nomor</span>
+<span class="text-sm font-medium text-[#4338ca] hover:scale-105 transition-transform cursor-pointer">cara</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main></div></body></html>
